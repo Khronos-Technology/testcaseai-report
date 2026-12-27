@@ -1,0 +1,22 @@
+name: testcaseAI report
+description: Sends test results (JUnit XML) and coverage (Cobertura or JaCoCo XML) to the testcaseAI dashboard.
+author: Khronos Technology
+branding:
+  icon: check-circle
+  color: blue
+inputs:
+  tests:
+    description: JUnit XML files. One path or glob per line, relative to the repository root.
+    required: false
+  coverage:
+    description: Cobertura or JaCoCo XML files. One path or glob per line, relative to the repository root.
+    required: false
+  fail-on-error:
+    description: Fail the job when the report cannot be sent.
+    default: 'false'
+  api-url:
+    description: testcaseAI API address.
+    default: https://api.testcaseai.com.br
+runs:
+  using: node24
+  main: index.mjs
