@@ -32,6 +32,7 @@ Os padrões aceitam `**`. Use aspas quando começarem com `*`: `tests: '**/build
 
 - **Dados:** o testcaseAI guarda as quantidades, a cobertura e, dos testes que falharam, o nome e uma mensagem curta. O arquivo não é guardado.
 - **Mesmo código em dois jobs:** envie a cobertura em apenas um deles, senão as linhas contam duas vezes.
+- **Empresas que só permitem actions aprovadas:** quem administra o GitHub precisa liberar `Khronos-Technology/testcaseai-report@*` em **Settings › Actions › General**.
 - **Limites:** 20 MB e 1.000 arquivos por envio. PR vindo de fork não envia, porque o GitHub não identifica esses jobs.
 
 ## English
@@ -50,6 +51,7 @@ Globs accept `**`. Quote them when they start with `*`: `tests: '**/build/test-r
 
 - **Data:** testcaseAI stores the counts, the coverage and, for failed tests, the name and a short message. The file is not stored.
 - **Same code in two jobs:** send coverage from only one of them, otherwise the lines count twice.
+- **Companies that only allow approved actions:** a GitHub administrator must allow `Khronos-Technology/testcaseai-report@*` in **Settings › Actions › General**.
 - **Limits:** 20 MB and 1,000 files per report. Pull requests from forks cannot send, because GitHub does not identify those jobs.
 
 ## Licença / License
