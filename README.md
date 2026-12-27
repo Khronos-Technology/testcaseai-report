@@ -28,7 +28,7 @@ Antes, um administrador escolhe o repositório em **Tarefas › Configurações 
 | `coverage` | Arquivos Cobertura XML ou JaCoCo XML. Opcional. |
 | `fail-on-error` | `true` reprova o job se o envio falhar. O padrão é `false`: só mostra um aviso. |
 
-Os padrões aceitam `**`, por exemplo `**/build/test-results/test/TEST-*.xml`. As pastas `node_modules` e `.git` ficam de fora.
+Os padrões aceitam `**`. Use aspas quando começarem com `*`: `tests: '**/build/test-results/test/TEST-*.xml'`. As pastas `node_modules` e `.git` ficam de fora.
 
 - **Dados:** o testcaseAI guarda as quantidades, a cobertura e, dos testes que falharam, o nome e uma mensagem curta. O arquivo não é guardado.
 - **Mesmo código em dois jobs:** envie a cobertura em apenas um deles, senão as linhas contam duas vezes.
@@ -46,7 +46,7 @@ In the job that runs your tests, add the `id-token: write` permission and the st
 | `coverage` | Cobertura XML or JaCoCo XML files. Optional. |
 | `fail-on-error` | `true` fails the job when sending fails. Default `false`: only a warning. |
 
-Globs accept `**`. The `node_modules` and `.git` folders are skipped.
+Globs accept `**`. Quote them when they start with `*`: `tests: '**/build/test-results/test/TEST-*.xml'`. The `node_modules` and `.git` folders are skipped.
 
 - **Data:** testcaseAI stores the counts, the coverage and, for failed tests, the name and a short message. The file is not stored.
 - **Same code in two jobs:** send coverage from only one of them, otherwise the lines count twice.
